@@ -35,7 +35,7 @@ number_of_colors = max(colors.values())
 print("Frequencies used:", number_of_colors)
 print("Conflicts:", conflicts)
 
-# Display (the multiplication by 0.618 makes close numbers look different).
+# Display (the multiplication by 0.618 and %1 transfert colors to the good interval).
 node_colors = [colormaps["hsv"]((colors[node] * 0.618) % 1) for node in positions]
 draw_graph(positions, neighbors, node_colors,
            f"Welsh-Powell, {OPERATOR}: {number_of_colors} frequencies")
