@@ -32,4 +32,4 @@ if __name__ == "__main__":
 
     print(f"Operator: {OPERATOR}")
     print(f"Clique size (lower bound): {len(clique)}")
-    print(f"Antennas in clique: {clique}")
+    
