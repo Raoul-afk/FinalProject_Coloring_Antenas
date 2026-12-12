@@ -24,18 +24,19 @@ def welsh_powell(neighbors):
     return colors
 
 
-positions, neighbors = load_graph(GRAPH_FILE)
-colors = welsh_powell(neighbors)
+if __name__ == "__main__":
+    positions, neighbors = load_graph(GRAPH_FILE)
+    colors = welsh_powell(neighbors)
 
-# Check: two connected nodes must never have the same color.
-conflicts = sum(1 for u in neighbors for v in neighbors[u]
-                if u < v and colors[u] == colors[v])
-number_of_colors = max(colors.values())
+    # Check: two connected nodes must never have the same color.
+    conflicts = sum(1 for u in neighbors for v in neighbors[u]
+                    if u < v and colors[u] == colors[v])
+    number_of_colors = max(colors.values())
 
-print("Frequencies used:", number_of_colors)
-print("Conflicts:", conflicts)
+    print("Frequencies used:", number_of_colors)
+    print("Conflicts:", conflicts)
 
-# Display (the multiplication by 0.618 and %1 transfert colors to the good interval).
-node_colors = [colormaps["hsv"]((colors[node] * 0.618) % 1) for node in positions]
-draw_graph(positions, neighbors, node_colors,
-           f"Welsh-Powell, {OPERATOR}: {number_of_colors} frequencies")
+    # Display (the multiplication by 0.618 and %1 transfert colors to the good interval).
+    node_colors = [colormaps["hsv"]((colors[node] * 0.618) % 1) for node in positions]
+    draw_graph(positions, neighbors, node_colors,
+               f"Welsh-Powell, {OPERATOR}: {number_of_colors} frequencies")
