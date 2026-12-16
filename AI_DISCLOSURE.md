@@ -18,7 +18,7 @@ This file states honestly how AI tools were used in this project, as required by
 | `app.py` (Streamlit interface) | AI-generated, reviewed | Claude wrote the interface. It calls the group's own functions (`build_graph`, `welsh_powell`, `dsatur`, `find_clique`, `draw_background`) and does not change their logic. |
 | `welsh_powell.py` | Small AI-assisted change | Claude moved the code that runs the coloring and opens the map under `if __name__ == "__main__":`, so that the interface can import the function. The algorithm itself was written by [TODO]. |
 | `README.md` | AI-assisted | Claude drafted the README from the code, the data and the results; the group checked and completed it. |
-| Data scripts (`data/To_Surabaya.py`, `data/remove_dedup.py`, `Dataset_to_Graph.py`) | [TODO Calixte: none / AI-assisted, which parts] | |
+| Data scripts (`data/cleaning_data.py`, `Dataset_to_Graph.py`) | [TODO Calixte: none / AI-assisted, which parts] | |
 | Algorithms (`welsh_powell.py`, `Dsatur.py`, `Clique.py`) and map (`graph_map.py`) | [TODO Emmanuel / Calixte: none / AI-assisted, which parts] | |
 
 ## How we checked and understood the AI output

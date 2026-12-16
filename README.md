@@ -119,10 +119,8 @@ python Clique.py         # lower bound
 **Rebuild the data from scratch** (optional, the results are already in `data/` and `graphs_out/`):
 
 ```bash
-[TODO Calixte: exact commands, once the scripts read and write the files in the repo]
 cd data
-python To_Surabaya.py        # 510.csv -> Surabaya box
-python remove_dedup.py       # -> surabaya_dataset.csv
+python cleaning_data.py      # 510.csv -> surabaya_lte.csv -> surabaya_dataset.csv
 cd ..
 python Dataset_to_Graph.py   # -> graphs_out/graph_<operator>.json
 ```

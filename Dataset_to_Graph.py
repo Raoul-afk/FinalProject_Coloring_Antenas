@@ -63,7 +63,7 @@ def build_graph(rows: list[dict]) -> dict:
 
 
 def main():
-    csv_path = BASE_DIR / "surabaya_lte_2g_all - surabaya_lte_2g_all.csv"
+    csv_path = BASE_DIR / "data" / "surabaya_dataset.csv"
     with open(csv_path, newline="", encoding="utf-8") as f:
         reader = csv.DictReader(f)
         data = [{k.strip(): v for k, v in row.items()} for row in reader]
