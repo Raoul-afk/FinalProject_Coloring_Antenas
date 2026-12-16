@@ -120,7 +120,7 @@ python Clique.py         # lower bound
 
 ```bash
 cd data
-python cleaning_data.py      # 510.csv -> surabaya_lte.csv -> surabaya_dataset.csv
+python cleaning_data.py      # 510.csv -> surabaya_dataset.csv
 cd ..
 python Dataset_to_Graph.py   # -> graphs_out/graph_<operator>.json
 ```
